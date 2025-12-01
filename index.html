@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ShoreSquad - Rally your crew, track weather, and hit the next beach cleanup with our dope map app!">
+    <meta name="theme-color" content="#00A6B8">
+    <title>ShoreSquad - Beach Cleanup Made Easy</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="header" role="banner">
+        <nav class="nav" role="navigation" aria-label="Main navigation">
+            <div class="container">
+                <a href="#home" class="logo" aria-label="ShoreSquad Home">
+                    <span class="logo-text">🌊 ShoreSquad</span>
+                </a>
+                <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                    <span class="hamburger"></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#features" class="nav-link">Features</a></li>
+                    <li><a href="#join" class="nav-link">Join</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <h1 class="hero-title fade-in">Rally Your Crew, Clean the Coast</h1>
+                <p class="hero-subtitle fade-in">Track weather, find cleanups, and make waves with ShoreSquad.</p>
+                <a href="#join" class="btn btn-primary fade-in">Get Started</a>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">Why ShoreSquad?</h2>
+                <p class="section-text">We mobilize young people to clean beaches, using weather and maps for easy planning. Make eco-action fun and connected.</p>
+            </div>
+        </section>
+
+        <section id="features" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">Features</h2>
+                <div class="features-grid">
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">🗺️</div>
+                        <h3>Interactive Maps</h3>
+                        <p>Find cleanups near you with real-time location data.</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">☀️</div>
+                        <h3>Weather Tracking</h3>
+                        <p>Plan around weather conditions for the best experience.</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">👥</div>
+                        <h3>Social Squad</h3>
+                        <p>Connect with your crew and track collective impact.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="join" class="section">
+            <div class="container">
+                <h2 class="section-title">Join the Movement</h2>
+                <form class="join-form" aria-label="Sign up form">
+                    <label for="email" class="visually-hidden">Email address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required aria-required="true">
+                    <button type="submit" class="btn btn-secondary">Sign Up</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="contact" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">Get in Touch</h2>
+                <p class="section-text">Have questions? Reach out at <a href="mailto:hello@shoresquad.com">hello@shoresquad.com</a></p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <p>&copy; 2024 ShoreSquad. Making waves for cleaner shores.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
